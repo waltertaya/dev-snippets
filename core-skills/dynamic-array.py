@@ -1,5 +1,5 @@
 '''
-source:- neetcode.io/problems/dynamicArray/question
+source:- https://neetcode.io/problems/dynamicArray/question
 python version:- 3.14.4
 
 Challenge: Design Dynamic Array (Resizable Array)
